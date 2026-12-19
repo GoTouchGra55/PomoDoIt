@@ -20,7 +20,7 @@ export default function Quote() {
   return (
     <div className="font-mono pt-8 text-sm flex flex-col text-gray-50">
       <h1>"{data.quote}"</h1>
-      <p className="self-end pt-2">- {data.author}</p>
+      <p className="self-end pt-2 text-xl">— {data.author}</p>
     </div>
   );
 }

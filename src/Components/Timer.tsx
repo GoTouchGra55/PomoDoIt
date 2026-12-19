@@ -1,4 +1,8 @@
-export default function Timer() {
+interface TimerProps {
+  start: boolean;
+}
+
+export default function Timer({ start }: TimerProps) {
   return (
     <div
       className="border-2 w-60 h-60 rounded-full flex justify-center
